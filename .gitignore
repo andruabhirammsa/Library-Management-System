@@ -1,0 +1,7 @@
+.metadata/
+# VS Code workspace settings
+.vscode/
+# Eclipse and build artifacts
+*.log
+*.tmp
+*.bak
